@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/can1357/oh-my-pi/main/packages/coding-agent/src/config/mcp-schema.json",
+  "mcpServers": {
+    "stm32-cubemx": {
+      "type": "stdio",
+      "command": "/home/ian/project/MCP_cubemx/.venv/bin/stm32-cubemx-agent",
+      "args": [],
+      "cwd": "/home/ian/project/MCP_cubemx",
+      "timeout": 120000,
+      "instructions": true,
+      "env": {
+        "STM32_CUBEMX_ALLOWED_ROOTS": "/home/ian/project",
+        "STM32_CUBEMX_PATH": "/usr/bin/stm32cubemx",
+        "STM32_CUBEMX_DB": "/opt/stm32cubemx/db",
+        "STM32_CUBEMX_EVIDENCE_CACHE": "/home/ian/.cache/stm32-cubemx-agent/evidence",
+        "STM32_CUBEMX_TIMEOUT": "90"
+      }
+    }
+  }
+}
